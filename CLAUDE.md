@@ -14,18 +14,5 @@
 ## Python Coding Guidelines:
 
 - **ALWAYS** use `uv` over regular `pip`.
-- Do not add overly verbose docstrings except where instructed. A succinct string detailing what the function or class does is sufficient.
-- Do not use `from __future__ import annotations`. This is not required post Python 3.10+. Instead, postponed annotations are enabled by default when type hints are surrounded by "" marks.
-- Unless there is a very good reason to do so, always import at the top of the script. Standard libraries should come first, followed by a double return, then installed libraries, then local modules, e.g.
-
-```import json
-from typing import Any
-
-from openai import AzureOpenAI
-
-from app.evals.schemas import JudgeScore, to_float_01
-```
-
-- Prefer pathlib.Path over string paths.
 - When developing with uv, avoid using `uv run python *` or `uv pip *`. Prefer uv best practice like `uv run *` and `uv add/remove *`.
 - Prefer a single config file that uses pydantic's `BaseModel` over global constants at the top of scripts, e.g. `DEFAULT_URL = ...`. This centralises configuration and type checks constants for free.

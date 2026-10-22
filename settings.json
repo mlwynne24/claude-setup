@@ -113,7 +113,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
+  "model": "claude-fable-5-1[1m]",
   "hooks": {
     "SessionStart": [
       {
@@ -134,6 +134,11 @@
     "frontend-design@claude-plugins-official": true
   },
   "effortLevel": "medium",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    }
+  },
   "tui": "default",
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
@@ -173,10 +178,5 @@
       "**Org-specific CLIs**: uv (per .claude/CLAUDE.md — always use uv over pip; avoid `uv run python *` / `uv pip *`, prefer `uv run *` / `uv add/remove *`), gh, az, terraform",
       "**Routine under repo prefix**: uv sync/run/add/remove, ruff check/format, mypy, pytest, npm --prefix workflows/slides/node, scripts/generate_registry.py are routine within this repo"
     ]
-  },
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "high"
-    }
   }
 }
