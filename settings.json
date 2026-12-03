@@ -120,6 +120,7 @@
       "effortLevel": "high"
     }
   },
+  "idleCompaction": false,
   "tui": "default",
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
