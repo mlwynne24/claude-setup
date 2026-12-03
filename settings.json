@@ -83,7 +83,6 @@
       "Bash(git push -f*)",
       "Bash(git push * -f*)",
       "Bash(git clean -f *)",
-      "Bash(git branch -D *)",
       "Bash(git commit --amend *)",
       "Bash(npm publish *)",
       "Bash(cargo publish *)",
