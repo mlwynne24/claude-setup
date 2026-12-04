@@ -15,4 +15,3 @@
 
 - **ALWAYS** use `uv` over regular `pip`.
 - When developing with uv, avoid using `uv run python *` or `uv pip *`. Prefer uv best practice like `uv run *` and `uv add/remove *`.
-- Prefer a single config file that uses pydantic's `BaseModel` over global constants at the top of scripts, e.g. `DEFAULT_URL = ...`. This centralises configuration and type checks constants for free.

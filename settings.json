@@ -119,10 +119,10 @@
       "effortLevel": "high"
     }
   },
-  "idleCompaction": false,
   "tui": "default",
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
+  "idleCompaction": false,
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
